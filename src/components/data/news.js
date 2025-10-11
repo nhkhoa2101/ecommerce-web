@@ -1,0 +1,111 @@
+const news = [
+    {
+        id: 1,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1576041/nha-thuoc-an-khang-ket-hop-cung-menarini-to-chuc-hoi-thao-thumb638782475425970900.jpg',
+        title:'Nhà thuốc An Khang kết hợp cùng Menarini tổ chức hội thảo "Tư vấn và kiểm soát hiệu quả các bệnh lý đau thường gặp tại nhà thuốc"',
+        time:'1 tuần trước',
+    },
+    {
+        id: 2,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1398336/cac-loai-duong-an-kieng-tot-hien-nay-anh-thumbnail638767044373753055.jpg',
+        title:'Nên mua đường ăn kiêng loại nào cho chế độ ăn lành mạnh?',
+        time:'1 tuần trước',
+    },
+    {
+        id: 3,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564831/Uong-vitamin-E-co-gay-roi-loan-kinh-nguyet-khong-thumb-1200x628.jpg',
+        title:'Uống vitamin E có gây rối loạn kinh nguyệt không?',
+        time:'1 tuần trước',
+    },
+    {
+        id: 4,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1379341/cach-uong-multivitamin-hieu-qua-an-toan-thumb-3-1200x628.jpg',
+        title:'Cách uống multivitamin hiệu quả, an toàn và những lưu ý khi sử dụng',
+        time:'1 tuần trước',
+    },
+    {
+        id: 5,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564832/Huong-dan-so-cuu-nguoi-bi-giat-dien-dung-cach-va-mot-so-luu-y-khi-so-cuu-thumb-1200x628.jpg',
+        title:'Hướng dẫn sơ cứu người bị giật điện đúng cách và một số lưu ý khi sơ cứu',
+        time:'1 tuần trước',
+    },
+    {
+        id: 6,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1570588/nhung-dau-hieu-cua-co-the-khi-thieu-vitamin-e638642647964293462.jpg',
+        title:'Những dấu hiệu của cơ thể khi thiếu vitamin E',
+        time:'1 tuần trước',
+    },
+    {
+        id: 7,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1379341/cach-uong-multivitamin-hieu-qua-an-toan-thumb-3-1200x628.jpg',
+        title:'Cách uống multivitamin hiệu quả, an toàn và những lưu ý khi sử dụng',
+        time:'1 tuần trước',
+    },
+    {
+        id: 8,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564832/Huong-dan-so-cuu-nguoi-bi-giat-dien-dung-cach-va-mot-so-luu-y-khi-so-cuu-thumb-1200x628.jpg',
+        title:'Hướng dẫn sơ cứu người bị giật điện đúng cách và một số lưu ý khi sơ cứu',
+        time:'1 tuần trước',
+    },
+    {
+        id: 9,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1570588/nhung-dau-hieu-cua-co-the-khi-thieu-vitamin-e638642647964293462.jpg',
+        title:'Những dấu hiệu của cơ thể khi thiếu vitamin E',
+        time:'1 tuần trước',
+    },
+    {
+        id: 10,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1379341/cach-uong-multivitamin-hieu-qua-an-toan-thumb-3-1200x628.jpg',
+        title:'Cách uống multivitamin hiệu quả, an toàn và những lưu ý khi sử dụng',
+        time:'1 tuần trước',
+    },
+    {
+        id: 11,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564832/Huong-dan-so-cuu-nguoi-bi-giat-dien-dung-cach-va-mot-so-luu-y-khi-so-cuu-thumb-1200x628.jpg',
+        title:'Hướng dẫn sơ cứu người bị giật điện đúng cách và một số lưu ý khi sơ cứu',
+        time:'1 tuần trước',
+    },
+    {
+        id: 12,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1570588/nhung-dau-hieu-cua-co-the-khi-thieu-vitamin-e638642647964293462.jpg',
+        title:'Những dấu hiệu của cơ thể khi thiếu vitamin E',
+        time:'1 tuần trước',
+    },
+    {
+        id: 13,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1379341/cach-uong-multivitamin-hieu-qua-an-toan-thumb-3-1200x628.jpg',
+        title:'Cách uống multivitamin hiệu quả, an toàn và những lưu ý khi sử dụng',
+        time:'1 tuần trước',
+    },
+    {
+        id: 14,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564832/Huong-dan-so-cuu-nguoi-bi-giat-dien-dung-cach-va-mot-so-luu-y-khi-so-cuu-thumb-1200x628.jpg',
+        title:'Hướng dẫn sơ cứu người bị giật điện đúng cách và một số lưu ý khi sơ cứu',
+        time:'1 tuần trước',
+    },
+    {
+        id: 15,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1570588/nhung-dau-hieu-cua-co-the-khi-thieu-vitamin-e638642647964293462.jpg',
+        title:'Những dấu hiệu của cơ thể khi thiếu vitamin E',
+        time:'1 tuần trước',
+    },
+    {
+        id: 16,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1379341/cach-uong-multivitamin-hieu-qua-an-toan-thumb-3-1200x628.jpg',
+        title:'Cách uống multivitamin hiệu quả, an toàn và những lưu ý khi sử dụng',
+        time:'1 tuần trước',
+    },
+    {
+        id: 17,
+        img: 'https://cdn.tgdd.vn/News/Thumb/1564832/Huong-dan-so-cuu-nguoi-bi-giat-dien-dung-cach-va-mot-so-luu-y-khi-so-cuu-thumb-1200x628.jpg',
+        title:'Hướng dẫn sơ cứu người bị giật điện đúng cách và một số lưu ý khi sơ cứu',
+        time:'1 tuần trước',
+    },
+    {
+        id: 18,
+        img: 'https://cdnv2.tgdd.vn/mwg-static/ankhang/News/Thumb/1570588/nhung-dau-hieu-cua-co-the-khi-thieu-vitamin-e638642647964293462.jpg',
+        title:'Những dấu hiệu của cơ thể khi thiếu vitamin E',
+        time:'1 tuần trước',
+    },
+]
+export default news;   
