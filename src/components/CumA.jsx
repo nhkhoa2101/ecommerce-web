@@ -1,6 +1,7 @@
 import React from 'react'
 import CumACarousel from './CumACarousel'
-import TestFunc from './testFunc'
+import TestFunc from './TestFunc'
+
 
 const CumA = () => {
   return (
